@@ -1,0 +1,13 @@
+{
+  "name": "vulnerable-components-ctf",
+  "version": "1.0.0",
+  "description": "OWASP - Vulnerable and Outdated Components",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "4.17.11"
+  }
+}
